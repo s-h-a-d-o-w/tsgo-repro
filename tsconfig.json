@@ -1,5 +1,7 @@
 {
   "compilerOptions": {
+    // "types": ["node"], // tsc needs this, tsgo doesn't
+
     "lib": ["dom", "dom.iterable", "esnext"],
     "allowImportingTsExtensions": true,
     "allowJs": false,
